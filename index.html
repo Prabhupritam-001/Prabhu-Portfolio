@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabhu Pritam Pradhan - 3D Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-container">
+            <div class="neon-loader">
+                <div class="loading-text">INITIALIZING</div>
+                <div class="loading-bar">
+                    <div class="loading-fill"></div>
+                </div>
+                <div class="loading-percentage">0%</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="neon-text">PPP</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-controls">
+                <div class="hamburger">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section with 3D Sphere -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="glitch-text" data-text="PRABHU PRITAM PRADHAN">
+                        <span>PRABHU PRITAM PRADHAN</span>
+                    </h1>
+                    <p class="hero-subtitle">SOFTWARE DEVELOPER</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Location</span>
+                            <span class="stat-value">Balugaon, Khordha</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">University</span>
+                            <span class="stat-value">GIET University</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Domain</span>
+                            <span class="stat-value">CSE AIML</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollToSection('about')">Explore My Work</button>
+                        <button class="btn btn-secondary" onclick="scrollToSection('contact')">Get In Touch</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <!-- 3D Sphere with Dots (Three.js) -->
+                    <div class="threejs-container">
+                        <!-- Three.js will render here -->
+                    </div>
+                    
+                    <!-- Enhanced Floating Spheres -->
+                    <div class="floating-sphere"></div>
+                    <div class="floating-sphere"></div>
+                    <div class="floating-sphere"></div>
+                    <div class="floating-sphere"></div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="scroll-text">SCROLL DOWN</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            I'm a passionate Software Developer currently pursuing my BTech in Computer Science and Engineering 
+                            with a specialization in Artificial Intelligence and Machine Learning at GIET University, Gunupur. 
+                            My journey in technology has been driven by a constant curiosity and a desire to create innovative solutions.
+                        </p>
+                        <p>
+                            With a solid foundation in programming languages like Python, Java, C, and C++, I'm continuously expanding 
+                            my skill set to stay at the forefront of technological advancements. I'm particularly interested in the 
+                            intersection of software development and machine learning, where I can apply my knowledge to create 
+                            intelligent and impactful applications.
+                        </p>
+                    </div>
+                    <div class="about-image">
+                        <div class="neon-frame">
+                            <div class="profile-photo">
+                                <img src="IMG_0605.JPG" alt="Prabhu Pritam Pradhan" onerror="handleProfileImageError(this)">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="skills-content">
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <h3>Python</h3>
+                            <p>Advanced proficiency in Python programming with experience in various frameworks and libraries.</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill python-fill"></div>
+                                </div>
+                                <span>Advanced</span>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fab fa-java"></i>
+                            </div>
+                            <h3>Java</h3>
+                            <p>Strong foundation in Java programming with object-oriented programming principles.</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill java-fill"></div>
+                                </div>
+                                <span>Intermediate</span>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-c"></i>
+                            </div>
+                            <h3>C Programming</h3>
+                            <p>Extensive experience with C programming and low-level system understanding.</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill c-fill"></div>
+                                </div>
+                                <span>Advanced</span>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-c-plus-plus"></i>
+                            </div>
+                            <h3>C++</h3>
+                            <p>Proficient in C++ with experience in data structures and algorithms.</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill cpp-fill"></div>
+                                </div>
+                                <span>Advanced</span>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>Machine Learning</h3>
+                            <p>Currently learning and exploring machine learning concepts and applications.</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill ml-fill"></div>
+                                </div>
+                                <span>Learning</span>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3>Web Development</h3>
+                            <p>Experience with HTML, CSS, and JavaScript for creating interactive web applications.</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill web-fill"></div>
+                                </div>
+                                <span>Intermediate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-content">
+                    <div class="project-grid">
+                        <div class="project-card">
+                            <div class="project-image">
+                                <div class="project-overlay">
+                                    <h3>Weather Forecasting</h3>
+                                    <p>Web-based weather application</p>
+                                    <div class="project-tech">
+                                        <span>HTML</span>
+                                        <span>CSS</span>
+                                        <span>JavaScript</span>
+                                        <span>OpenWeather API</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-info">
+                                <h3>SkyWatch - Weather Forecasting Application</h3>
+                                <p>A responsive web application that provides real-time weather information, 5-day forecasts, air quality data, and climate details using the OpenWeather API. Features include location-based weather, sunrise/sunset times, humidity, pressure, and wind speed data.</p>
+                                <div class="project-links">
+                                    <a href="#" class="btn btn-outline" onclick="openWeatherApp()">View Demo</a>
+                                    <a href="#" class="btn btn-outline" onclick="showWeatherCode()">Source Code</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image face-recognition">
+                                <div class="project-overlay">
+                                    <h3>Face Recognition</h3>
+                                    <p>AI-powered identification system</p>
+                                    <div class="project-tech">
+                                        <span>Python</span>
+                                        <span>OpenCV</span>
+                                        <span>ML</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-info">
+                                <h3>Face Recognition System</h3>
+                                <p>An ongoing project implementing facial recognition technology for security and identification purposes.</p>
+                                <div class="project-links">
+                                    <a href="#" class="btn btn-outline">View Demo</a>
+                                    <a href="#" class="btn btn-outline">Source Code</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image coming-soon">
+                                <div class="project-overlay">
+                                    <h3>Coming Soon</h3>
+                                    <p>More exciting projects</p>
+                                    <div class="project-tech">
+                                        <span>Stay Tuned</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-info">
+                                <h3>Additional Projects</h3>
+                                <p>Currently working on several exciting projects that will be showcased here soon.</p>
+                                <div class="project-links">
+                                    <a href="#" class="btn btn-outline">Check Back Soon</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <div class="contact-methods">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span>Email</span>
+                                    <a href="mailto:prabhupritampradhan4@gmail.com">prabhupritampradhan4@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-github"></i>
+                                <div>
+                                    <span>GitHub</span>
+                                    <a href="https://github.com/Prabhupritam-001" target="_blank">github.com/Prabhupritam-001</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-linkedin"></i>
+                                <div>
+                                    <span>LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/prabhu-pritam-pradhan-93193435a" target="_blank">linkedin.com/in/prabhu-pritam-pradhan</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span>Location</span>
+                                    <span>Balugaon, Khordha, Odisha 752030</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chatbot Floating Button -->
+        <div class="chatbot-float" id="chatbotFloat" onclick="toggleChatWindow()">
+            <div class="chatbot-icon">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="chatbot-tooltip">Chat with AI Assistant</div>
+        </div>
+
+        <!-- Chat Window Modal -->
+        <div class="chat-window" id="chatWindow" style="display: none;">
+            <div class="chat-header">
+                <div class="bot-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="bot-info">
+                    <h4>PPP Assistant</h4>
+                    <p>AI-Powered Portfolio Assistant</p>
+                </div>
+                <div class="bot-status">
+                    <div class="status-indicator"></div>
+                    <span>Online</span>
+                </div>
+                <button class="close-chat" onclick="toggleChatWindow()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    Hello! I'm your AI assistant. How can I help you learn more about Prabhu's work and experience?
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="userInput" placeholder="Type your message..." onkeypress="handleKeyPress(event)">
+                <button onclick="sendMessage()" class="btn btn-primary">Send</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-secondary">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tweenjs/tween.js@18.6.4/dist/tween.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
